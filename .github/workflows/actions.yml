@@ -1,4 +1,4 @@
-name: Deploy Prestamos CuentasConfiguracion to AWS
+name: Deploy Banco transaction to AWS
 
 on:
   push:
@@ -9,10 +9,10 @@ on:
 env:
   AWS_REGION: us-east-2
   ECR_REGISTRY: 425784381978.dkr.ecr.us-east-2.amazonaws.com
-  ECR_REPOSITORY: banquito-prestamos-analisis
+  ECR_REPOSITORY: banquito-banco-prestamos
   ECS_CLUSTER: banquito-cluster
-  ECS_SERVICE: banquito-prestamos-analisis
-  CONTAINER_NAME: prueba-container
+  ECS_SERVICE: banquito-banco-prestamos
+  CONTAINER_NAME: prestamos-container
 
 jobs:
   deploy:
